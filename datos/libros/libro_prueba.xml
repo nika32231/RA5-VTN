@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<libro id="L001" isbn="978-84-376-0494-7">
+    <titulo>Don Quijote de la Mancha</titulo>
+    <autor>Miguel de Cervantes</autor>
+    <anio>1605</anio>
+    <genero>Novela</genero>
+    <genero>Clasico</genero>
+    <disponible>true</disponible>
+</libro>
